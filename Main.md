@@ -45,3 +45,14 @@
 | ExtensionNotFound | A cog does not exist | Contact developer |
 | NoEntryPointError | A cog does not have code attached | Contact developer |
 | ExtensionFailed | An error occurred when running the code of a cog | Contact developer |
+
+## Cogs
+* acas
+* bot
+* default
+* economy
+* events
+* fun
+* leveling
+* stocks
+* vc
