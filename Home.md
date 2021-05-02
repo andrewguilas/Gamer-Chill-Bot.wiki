@@ -1,1 +1,1 @@
-# A bot tasked to serve the Gamer Chill Spot.
+# A bot for the Gamer Chill Spot
