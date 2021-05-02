@@ -1,1 +1,53 @@
-# A bot for the Gamer Chill Spot
+# Description
+A bot for the Gamer Chill Spot.
+
+# Update Log
+## 7.x.x - Added settings and live stock ticker
+* 7.6.3 - Fixed leaderboard showing incorrect data. Adjusted version logs.
+* 7.6.2 - Added summary for portfolio.
+* 7.6.1 - Fixed cog VC not working.
+* 7.6.0 - Added live stock tickers.
+* 7.5.1 - Fixed showing incorrect stock data.
+* 7.5.0 - Patch update to prepare for next major update. Added better error handling. Removed roblox subscription. Removed invite to server, invite to channel, translate, and moderation commands. Fixed errors when selling all shares of a stock and rank showing incorrect progress. Increased performance.
+* 7.4.4 - Fixed bot's receiving EXP and money.
+* 7.4.3 - Rounded values in ?bal.
+* 7.4.2 - Fixed showing incorrect accents.
+* 7.4.1 - Fixed notifying users of subscriptions upon bot startup.
+* 7.4.0 - Added ?get to view valid vc_accent and vc_language settings.
+* 7.3.1 - Made ?forbes list net-worth instead of bank balance.
+* 7.3.0 - Created specific permissions for changing certain settings.
+* 7.2.5 - Merged ACAS with subscriptions. Do `?subscribe acas` to subscribe/unsubscribe from acas. Fixed acas not announcing block 1.
+* 7.2.4 - Added net-worth to ?bal.
+* 7.2.3 - Removed minecraft subscription and status because it caused the bot to randomly disconnect and slow down.
+* 7.2.2 - Added money reward for leveling up.
+* 7.2.1 - Fixed ACAS not making announcements.
+* 7.2.0 - Added ?updatelog.
+* 7.1.0 - Added ?status and minecraft server subscriptions.
+* 7.0.0 - Added settings, more portfolio info, and increased performance.
+## 6.x.x - Added VC, translate, and roblox notifier
+* 6.2.0 - Added roblox notifier.
+* 6.1.0 - Added translate commands.
+* 6.0.0 - Added VC and TTS. 
+## 5.x.x - Lottery and meme command
+* 5.2.0 - Added stock info.
+* 5.1.0 - Added meme.
+* 5.0.0 - Added lottery system. 
+## 4.x.x - Stock market 
+* 4.1.0 - Added userinfo and serverinfo.
+* 4.0.0 - Added stock market system. 
+## 3.x.x - Economy
+* 3.0.0 - Added economy system. 
+## 2.x.x - Leveling
+* 2.2.0 - Added earning EXP by playing in parties.
+* 2.0.1 - Added cooldown to earning EXP by messaging.
+* 2.1.0 - Added leveling system. 
+## 1.x.x - ACAS
+* 1.0.1 - Added changeactivity and changestatus. Fixed ACAS
+* 1.0.0 - Added ACAS 
+## 0.x.x - Help, fun, and game commands
+* 0.6.0 - Added emoji leaderboard, random person, whohasbigpp, and whohassmallpp.
+* 0.5.0 - Added sticks.
+* 0.4.0 - Added message leaderboard
+* 0.3.0 - Made bot run 24/7.
+* 0.2.0 - Added new help command.
+* 0.1.0 - Added tictactoe.
