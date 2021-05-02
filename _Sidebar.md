@@ -1,6 +1,21 @@
-# My menu
 * [Home][home]
-* [Default Commands][default_commands]
+* [Main][main]
+* [ACAS][acas]
+* [Default][default]
+* [Economy][economy]
+* [Events][events]
+* [Fun][fun]
+* [Leveling][leveling]
+* [Stocks][stocks]
+* [VC][vc]
 
 [home]: https://github.com/Vex87/Gamer-Chill-Bot/wiki/Home
-[default_commands]: https://github.com/Vex87/Gamer-Chill-Bot/wiki/Default-Commands
+[main]: https://github.com/Vex87/Gamer-Chill-Bot/wiki/Main
+[acas]: https://github.com/Vex87/Gamer-Chill-Bot/wiki/ACAS
+[default]: https://github.com/Vex87/Gamer-Chill-Bot/wiki/Default
+[economy]: https://github.com/Vex87/Gamer-Chill-Bot/wiki/Economy
+[events]: https://github.com/Vex87/Gamer-Chill-Bot/wiki/Events
+[fun]: https://github.com/Vex87/Gamer-Chill-Bot/wiki/Fun
+[leveling]: https://github.com/Vex87/Gamer-Chill-Bot/wiki/Leveling
+[stocks]: https://github.com/Vex87/Gamer-Chill-Bot/wiki/Stocks
+[vc]: https://github.com/Vex87/Gamer-Chill-Bot/wiki/VC
