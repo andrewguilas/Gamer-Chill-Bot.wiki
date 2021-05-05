@@ -3,6 +3,7 @@ A bot for the Gamer Chill Spot.
 
 # Update Log
 ## 7.x.x - Added settings and live stock ticker
+* 7.6.5 - Limited message leaderboard to 10 fields
 * 7.6.4 - Added SPY to live tickers
 * 7.6.3 - Fixed leaderboard showing incorrect data. Moved version log to wiki,
 * 7.6.2 - Added summary for portfolio.
