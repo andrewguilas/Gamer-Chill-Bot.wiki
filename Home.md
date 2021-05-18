@@ -2,6 +2,8 @@
 A bot for the Gamer Chill Spot.
 
 # Update Log
+## 8.x.x - Added bank
+* 8.0.0 - Added bank
 ## 7.x.x - Added settings and live stock ticker
 * 7.6.6 - Revamped settings. Made leaderboard ping you when done.
 * 7.6.5 - Limited message leaderboard to 10 fields
