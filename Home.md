@@ -2,7 +2,12 @@
 A bot for the Gamer Chill Spot.
 
 # Update Log
-## 8.x.x - Added bank
+## 8.x.x - Added bank & made ?meme DM only
+* 8.0.5 - Made the ?meme command DM’s only.
+* 8.0.4 - Fixed rounding issues.
+* 8.0.3 - Removed ?meme command.
+* 8.0.2 - Bot will now DM users when they level up (reverted).
+* 8.0.1 - Minor changes. Rip blame bot
 * 8.0.0 - Added bank
 ## 7.x.x - Added settings and live stock ticker
 * 7.6.6 - Revamped settings. Made leaderboard ping you when done.
