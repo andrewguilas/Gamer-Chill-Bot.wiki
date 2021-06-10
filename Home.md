@@ -3,6 +3,7 @@ A bot for the Gamer Chill Spot.
 
 # Update Log
 ## 8.x.x - Added bank & made ?meme DM only
+* 8.0.6 - Made most commands DMable and re-enabled ?meme.
 * 8.0.5 - Made the ?meme command DM’s only.
 * 8.0.4 - Fixed rounding issues.
 * 8.0.3 - Removed ?meme command.
