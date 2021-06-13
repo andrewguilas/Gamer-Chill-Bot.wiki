@@ -3,6 +3,11 @@ A bot for the Gamer Chill Spot.
 
 # Update Log
 ## 9.x.x - Added custom stocks
+* 9.3.0 - Added day & all charts for custom stocks.
+* 9.2.1 - Fixed minor bugs.
+* 9.2.0 - Added ?cancelorder & ?getorders
+* 9.1.0 - Added market hours for custom stocks.
+* 9.0.2 - Fixed minor bugs for ?bid and ?ask.
 * 9.0.1 - Updated version & ?help for the custom stocks.
 * 9.0.0 - Added custom stocks, ?stockinfo, ?bid, and ?ask.
 
