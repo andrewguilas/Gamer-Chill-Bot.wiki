@@ -3,6 +3,7 @@ A bot for the Gamer Chill Spot.
 
 # Update Log
 ## 9.x.x - Added custom stocks
+* 9.0.1 - Updated version & ?help for the custom stocks.
 * 9.0.0 - Added custom stocks, ?stockinfo, ?bid, and ?ask.
 
 ## 8.x.x - Added bank, added support for DMable commands, added ?daily
