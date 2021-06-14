@@ -3,13 +3,13 @@ A bot for the Gamer Chill Spot.
 
 # Update Log
 ## 9.x.x - Added custom stocks
-* 9.2.9 - Moved chart from ?stockinfo to ?chart. Added volume & average volume to ?stockinfo & ?chart.
-* 9.2.8 - Prevented duplicate memes
-* 9.2.7 - Optimized command parameters.
-* 9.2.6 - Made ?getprice to include daily change.
-* 9.2.5 - Made custom stock market close on weekends.
-* 9.2.4 - Fixed a bug where ?stockinfo showed the incorrect amount of shares of pending orders.
-* 9.2.3 - Fixed a bug where ?bid doesn't subtract money.
+* 9.2.8 - Moved chart from ?stockinfo to ?chart. Added volume & average volume to ?stockinfo & ?chart.
+* 9.2.7 - Prevented duplicate memes
+* 9.2.6 - Optimized command parameters.
+* 9.2.5 - Made ?getprice to include daily change.
+* 9.2.4 - Made custom stock market close on weekends.
+* 9.2.3 - Fixed a bug where ?stockinfo showed the incorrect amount of shares of pending orders.
+* 9.2.2 - Fixed a bug where ?bid doesn't subtract money.
 * 9.2.1 - Made ?stockinfo include correct market cap, outstanding shares, and circulating supply.
 * 9.2.0 - Added day & all charts for custom stocks.
 * 9.1.1 - Fixed minor bugs.
