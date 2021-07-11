@@ -3,6 +3,7 @@ A bot for the Gamer Chill Spot.
 
 # Update Log
 ## 9.x.x - Added custom stocks
+* 9.3.0-beta - Disabled ACAS, bank, economy, leveling, stocks, and terminal.
 * 9.2.8 - Moved chart from ?stockinfo to ?chart. Added volume & average volume to ?stockinfo & ?chart.
 * 9.2.7 - Prevented duplicate memes
 * 9.2.6 - Optimized command parameters.
