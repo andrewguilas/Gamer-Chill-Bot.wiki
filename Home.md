@@ -3,7 +3,7 @@ A bot for the Gamer Chill Spot.
 
 # Update Log
 ## 9.x.x - Added custom stocks
-* 9.3.2 - Added join channel & meme channels
+* 9.3.2 - Added meme channels setting
 * 9.3.1 - Added ?whitelist
 * 9.3.0-beta - Disabled ACAS, bank, economy, leveling, stocks, and terminal.
 * 9.2.8 - Moved chart from ?stockinfo to ?chart. Added volume & average volume to ?stockinfo & ?chart.
